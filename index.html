@@ -73,6 +73,30 @@
     .card p { margin: 0; color: var(--muted); }
     .price { margin-top: 14px !important; color: var(--accent) !important; font-weight: 600; }
 
+    /* Кейс: слева описание, справа «телефон» с живым демо */
+    .case {
+      display: grid; grid-template-columns: 1fr 300px; gap: 40px; align-items: center;
+      background: var(--card); border: 1px solid #252935; border-radius: 18px; padding: 32px;
+    }
+    .case h3 { margin: 0 0 12px; font-size: 24px; }
+    .case p { color: var(--muted); margin: 0 0 16px; }
+    .case ul { margin: 0 0 24px; padding-left: 20px; }
+    .case li { margin-bottom: 6px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .tag { font-size: 13px; padding: 4px 10px; border-radius: 20px; background: #252935; color: var(--muted); }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; }
+    .links .button { margin-top: 0; }
+    .button.secondary { background: transparent; border: 1px solid var(--accent); color: var(--accent); }
+    .phone {
+      width: 300px; height: 600px; border-radius: 36px; border: 10px solid #000;
+      overflow: hidden; background: #fff; box-shadow: 0 20px 60px rgba(0,0,0,.5);
+    }
+    .phone iframe { width: 100%; height: 100%; border: 0; }
+    @media (max-width: 760px) {
+      .case { grid-template-columns: 1fr; padding: 24px; }
+      .phone { margin: 0 auto; width: 280px; height: 560px; }
+    }
+
     footer { padding: 48px 0; color: var(--muted); border-top: 1px solid #252935; margin-top: 48px; }
   </style>
 </head>
@@ -112,9 +136,42 @@
     </div>
   </section>
 
+  <!-- ===== Кейсы ===== -->
+  <section class="container" id="cases">
+    <h2>Кейсы</h2>
+    <div class="case">
+      <div>
+        <h3>Приём заказов для поставщика продуктов <span class="tag">демо</span></h3>
+        <p>
+          Многие поставщики до сих пор принимают заказы от ресторанов по телефону и в WhatsApp:
+          менеджеры тратят часы на заявки, заказы теряются и путаются. Решение — Telegram-бот
+          с каталогом в виде мини-приложения: заказ занимает минуту и сразу приходит менеджеру.
+        </p>
+        <ul>
+          <li>Каталог с поиском и категориями прямо внутри Telegram</li>
+          <li>Минимальная сумма и время приёма заказов на завтра</li>
+          <li>«Повторить прошлый заказ» в одно нажатие</li>
+          <li>Мгновенное уведомление менеджеру со всеми деталями</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">Telegram Bot</span><span class="tag">Mini App</span>
+          <span class="tag">Python</span><span class="tag">HoReCa</span>
+        </div>
+        <div class="links">
+          <a class="button" href="https://t.me/myfood_orders_demo_bot" target="_blank" rel="noopener">Открыть бота</a>
+          <a class="button secondary" href="https://semenpupikin-sketch.github.io/order-miniapp/" target="_blank" rel="noopener">Демо каталога</a>
+        </div>
+      </div>
+      <!-- Живое демо: Mini App прямо на странице, можно нажимать -->
+      <div class="phone">
+        <iframe src="https://semenpupikin-sketch.github.io/order-miniapp/" title="Демо каталога заказов" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== Контакты ===== -->
   <footer class="container" id="contacts">
-    Telegram: @ваш_ник · Скоро здесь появятся кейсы
+    Telegram: @ваш_ник
   </footer>
 </body>
 </html>
