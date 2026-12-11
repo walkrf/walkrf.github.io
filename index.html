@@ -78,6 +78,7 @@
       display: grid; grid-template-columns: 1fr 300px; gap: 40px; align-items: center;
       background: var(--card); border: 1px solid #252935; border-radius: 18px; padding: 32px;
     }
+    .case + .case { margin-top: 20px; }
     .case h3 { margin: 0 0 12px; font-size: 24px; }
     .case p { color: var(--muted); margin: 0 0 16px; }
     .case ul { margin: 0 0 24px; padding-left: 20px; }
@@ -164,6 +165,33 @@
       <!-- Живое демо: Mini App прямо на странице, можно нажимать -->
       <div class="phone">
         <iframe src="https://semenpupikin-sketch.github.io/order-miniapp/" title="Демо каталога заказов" loading="lazy"></iframe>
+      </div>
+    </div>
+
+    <div class="case">
+      <div>
+        <h3>Интернет-магазин спорттоваров <span class="tag">демо</span></h3>
+        <p>
+          Сайт для магазина, который продаёт через соцсети и мессенджеры и хочет принимать
+          заказы онлайн. Покупатель сам выбирает товары, а владелец получает готовую заявку
+          с контактами и адресом — без долгой переписки.
+        </p>
+        <ul>
+          <li>Каталог с категориями и сортировкой по цене</li>
+          <li>Корзина, которая не пропадает после закрытия страницы</li>
+          <li>Форма заказа с проверкой телефона</li>
+          <li>Удобно на телефоне — там делают большинство покупок</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">Сайт</span><span class="tag">HTML/CSS/JS</span>
+          <span class="tag">Адаптивная вёрстка</span><span class="tag">E-commerce</span>
+        </div>
+        <div class="links">
+          <a class="button" href="https://semenpupikin-sketch.github.io/sport-shop/" target="_blank" rel="noopener">Открыть сайт</a>
+        </div>
+      </div>
+      <div class="phone">
+        <iframe src="https://semenpupikin-sketch.github.io/sport-shop/" title="Демо магазина спорттоваров" loading="lazy"></iframe>
       </div>
     </div>
   </section>
